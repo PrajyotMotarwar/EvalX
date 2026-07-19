@@ -1,0 +1,7 @@
+# Model identifiers exposed by the dashboard. Add compatible provider models here.
+openai:
+  - gpt-4o-mini
+anthropic:
+  - claude-3-5-haiku-latest
+gemini:
+  - gemini-1.5-flash
