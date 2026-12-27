@@ -1,0 +1,3 @@
+export default function Home() {
+  return <div className="shell"><aside><strong>◈ &nbsp; EvalX</strong><p>WORKSPACE</p><nav aria-label="Main navigation"><a href="/" aria-current="page">Overview</a></nav></aside><main><header><span>Workspace / Overview</span><span>EvalX 2.0</span></header><section><p className="eyebrow">BENCHMARK. COMPARE. OPTIMIZE.</p><h1>Evaluation overview</h1><p className="muted">A clear view of your model evaluations.</p><div className="empty"><div className="symbol">◇</div><h2>Your workspace is ready</h2><p>Model registration and evaluation runs will appear here as they become available.</p></div><a className="docs" href="http://localhost:8000/docs">View API documentation ↗</a></section></main></div>;
+}

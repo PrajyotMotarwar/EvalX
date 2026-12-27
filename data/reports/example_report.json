@@ -1,0 +1,3 @@
+[
+  {"model": "demo-model", "prompt_count": 3, "average_score": 1.0, "hallucination_rate": 0.0, "instruction_score": 1.0, "bias_score": 1.0}
+]
